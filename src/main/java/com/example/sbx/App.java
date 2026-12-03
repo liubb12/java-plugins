@@ -43,13 +43,13 @@ public class App {
     private static final boolean AUTO_ACCESS = envBool("AUTO_ACCESS", false);
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", ".tmp");
-    private static final String SUB_PATH = env("SUB_PATH", "etwtdfgee34rtrt456yyye45978rertyyr234e89pot456rpo");
-    private static final String UUID = env("UUID", "ede77f1b-809a-42d3-9f62-aeba4fbdb738");
+    private static final String SUB_PATH = env("SUB_PATH", "et69wtdfgee34rtrt456yyye45978rertyyr234e89pot456rpo");
+    private static final String UUID = env("UUID", "49c50ba1-4d13-4a8d-9bdf-5e05d9a1b02f");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "bo88.eu.cc:8008");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "JFPqIyPYAKhI7GcECQ3XbPxONPE1MYHl");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "swp.bo88.ccwu.cc");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZGFiYjljMzkxMmU1Y2E1YTVhNTQ4ZGU1ZjA0YWJiYTciLCJ0IjoiYTNkOWNiY2QtODMwMS00Y2VlLWExNTQtYTYzMDE0MDJhYzU3IiwicyI6Ik5HVTBaR0pqWlRBdE9UUXpaQzAwWWpCaExUZ3pNVGt0WldVM05UazBOek5tWVRkaCJ9");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "minestr.bo33.pp.ua");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiZGFiYjljMzkxMmU1Y2E1YTVhNTQ4ZGU1ZjA0YWJiYTciLCJ0IjoiYmUxMTNlMTgtYTFiZC00MWE1LTlhNTctNTdhNjExZjUxODA3IiwicyI6Ik9HRXpNREpsWkdJdE1qTmtZaTAwWTJRNExXRTRZV0V0TkRBd1kySTBaREZtWmpKaCJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String HY2_PORT = env("HY2_PORT", "");
@@ -58,7 +58,7 @@ public class App {
     private static final String REALITY_PORT = env("REALITY_PORT", "");
     private static final String CFIP = env("CFIP", "cf.877774.xyz");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "therose-IT");
+    private static final String NAME = env("NAME", "minestrator-FR");
     private static final String CHAT_ID = env("CHAT_ID", "");
     private static final String BOT_TOKEN = env("BOT_TOKEN", "");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
